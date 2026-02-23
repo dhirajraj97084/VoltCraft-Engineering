@@ -46,8 +46,20 @@ export default function Footer() {
             <li>Vithal Udyognagar GIDC, Anand, Gujarat</li>
             <li>Service Areas: Anand, Vadodara, Ahmedabad, Nadiad</li>
             <li>Contact: Dipendra Kumar Mishra</li>
-            <li>+91 98765 43210</li>
-            <li>dsengg@gmail.com</li>
+            <li>
+              <a href="tel:+919876543210" className="transition hover:text-brand-yellow" aria-label="Call VoltCraft Engineering">
+                +91 98765 43210
+              </a>
+            </li>
+            <li>
+              <a
+                href="mailto:dsengg@gmail.com"
+                className="transition hover:text-brand-yellow"
+                aria-label="Email VoltCraft Engineering"
+              >
+                dsengg@gmail.com
+              </a>
+            </li>
           </ul>
         </div>
       </div>

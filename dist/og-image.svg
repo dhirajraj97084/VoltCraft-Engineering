@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="VoltCraft Engineering Open Graph image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1f3a" />
+      <stop offset="100%" stop-color="#123b73" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="980" cy="110" r="180" fill="#ffd22e" opacity="0.08" />
+  <circle cx="180" cy="520" r="220" fill="#ffd22e" opacity="0.1" />
+  <text x="100" y="280" fill="#ffffff" font-size="68" font-family="Poppins, Arial, sans-serif" font-weight="700">
+    VoltCraft Engineering
+  </text>
+  <text x="100" y="350" fill="#ffd22e" font-size="34" font-family="Manrope, Arial, sans-serif" font-weight="600">
+    Industrial Electrical Installation &amp; Maintenance
+  </text>
+</svg>

@@ -18,6 +18,8 @@ function ServiceCard({ item, idx }) {
           src={item.image}
           alt={item.title}
           loading="lazy"
+          decoding="async"
+          sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
           className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
           onError={(event) => {
             event.currentTarget.src = fallbackImage;
@@ -63,6 +65,10 @@ export default function Home() {
           <img
             src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1920&q=80"
             alt="Industrial electrical site with engineers"
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
+            sizes="100vw"
             className="h-full w-full object-cover"
             onError={(event) => {
               event.currentTarget.src = fallbackImage;
@@ -145,6 +151,9 @@ export default function Home() {
           <img
             src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1800&q=70"
             alt=""
+            aria-hidden="true"
+            loading="lazy"
+            decoding="async"
             className="h-full w-full object-cover"
           />
         </div>
@@ -164,6 +173,8 @@ export default function Home() {
                   src={project.image}
                   alt={project.name}
                   loading="lazy"
+                  decoding="async"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
                   className="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"
                   onError={(event) => {
                     event.currentTarget.src = fallbackImage;
@@ -197,6 +208,9 @@ export default function Home() {
           <img
             src="https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&w=1800&q=70"
             alt=""
+            aria-hidden="true"
+            loading="lazy"
+            decoding="async"
             className="h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-brand-navy/82" />

@@ -27,6 +27,8 @@ export default function Navbar() {
           type="button"
           className="rounded-md border border-slate-200 p-2 text-brand-navy transition hover:border-brand-yellow md:hidden"
           aria-label="Toggle menu"
+          aria-expanded={isOpen}
+          aria-controls="mobile-menu"
           onClick={() => setIsOpen((prev) => !prev)}
         >
           <span className="block h-0.5 w-5 bg-current" />
@@ -34,7 +36,7 @@ export default function Navbar() {
           <span className="mt-1 block h-0.5 w-5 bg-current" />
         </button>
 
-        <nav className="hidden items-center gap-7 md:flex">
+        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
           {navLinks.map((link) => (
             <NavLink
               key={link.to}
@@ -65,7 +67,11 @@ export default function Navbar() {
       </div>
 
       {isOpen && (
-        <nav className="border-t border-slate-200 bg-white px-4 py-4 md:hidden">
+        <nav
+          id="mobile-menu"
+          className="border-t border-slate-200 bg-white px-4 py-4 md:hidden"
+          aria-label="Mobile navigation"
+        >
           <div className="space-y-2">
             {navLinks.map((link) => (
               <NavLink

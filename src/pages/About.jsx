@@ -27,6 +27,9 @@ export default function About() {
           <img
             src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1800&q=70"
             alt=""
+            aria-hidden="true"
+            loading="lazy"
+            decoding="async"
             className="h-full w-full object-cover"
           />
         </div>
@@ -47,6 +50,8 @@ export default function About() {
                 src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1400&q=80"
                 alt="Electrical engineers at work in industrial facility"
                 loading="lazy"
+                decoding="async"
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="aspect-[16/10] w-full object-cover"
                 onError={(event) => {
                   event.currentTarget.src =

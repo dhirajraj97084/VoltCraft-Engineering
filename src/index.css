@@ -20,6 +20,11 @@ body {
   box-sizing: border-box;
 }
 
+:focus-visible {
+  outline: 2px solid #ffd22e;
+  outline-offset: 2px;
+}
+
 h1,
 h2,
 h3,

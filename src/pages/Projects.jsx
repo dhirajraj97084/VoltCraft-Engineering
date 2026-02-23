@@ -23,6 +23,9 @@ export default function Projects() {
           <img
             src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1800&q=70"
             alt=""
+            aria-hidden="true"
+            loading="lazy"
+            decoding="async"
             className="h-full w-full object-cover"
           />
         </div>
@@ -43,6 +46,8 @@ export default function Projects() {
                     src={project.image}
                     alt={project.name}
                     loading="lazy"
+                    decoding="async"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
                     className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                     onError={(event) => {
                       event.currentTarget.src = fallbackImage;

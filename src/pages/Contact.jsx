@@ -1,11 +1,27 @@
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import PageHero from "../components/PageHero";
 import SectionTitle from "../components/SectionTitle";
 
 export default function Contact() {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const timeoutRef = useRef(null);
+
   useEffect(() => {
     document.title = "Contact | VoltCraft Engineering";
+    return () => {
+      if (timeoutRef.current) {
+        clearTimeout(timeoutRef.current);
+      }
+    };
   }, []);
+
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    setIsSubmitting(true);
+    timeoutRef.current = setTimeout(() => {
+      setIsSubmitting(false);
+    }, 1000);
+  };
 
   return (
     <>
@@ -43,7 +59,11 @@ export default function Contact() {
             </div>
           </div>
 
-          <form className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-7">
+          <form
+            className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft sm:p-7"
+            onSubmit={handleSubmit}
+            aria-label="Contact form"
+          >
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="text-sm font-semibold text-slate-800">
                 Full Name
@@ -95,9 +115,11 @@ export default function Contact() {
 
             <button
               type="submit"
-              className="mt-6 w-full rounded-lg bg-brand-navy px-4 py-3 font-semibold text-white transition hover:bg-brand-blue"
+              className="mt-6 w-full rounded-lg bg-brand-navy px-4 py-3 font-semibold text-white transition hover:bg-brand-blue disabled:cursor-not-allowed disabled:opacity-70"
+              disabled={isSubmitting}
+              aria-busy={isSubmitting}
             >
-              Send Inquiry
+              {isSubmitting ? "Sending..." : "Send Inquiry"}
             </button>
           </form>
         </div>
