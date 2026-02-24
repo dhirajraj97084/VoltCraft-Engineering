@@ -5,7 +5,7 @@ import { services } from "../data/services";
 import { projects } from "../data/projects";
 
 const fallbackImage =
-  "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80";
+  "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&w=1400";
 
 function ServiceCard({ item, idx }) {
   return (
@@ -63,7 +63,7 @@ export default function Home() {
           style={{ transform: `translateY(${Math.min(scrollY * 0.2, 80)}px)` }}
         >
           <img
-            src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1920&q=80"
+            src="https://images.pexels.com/photos/33694031/pexels-photo-33694031.jpeg?auto=compress&cs=tinysrgb&w=1920"
             alt="Industrial electrical site with engineers"
             loading="eager"
             fetchPriority="high"
@@ -149,7 +149,7 @@ export default function Home() {
       <section className="relative overflow-hidden bg-brand-sky/45 py-20">
         <div className="pointer-events-none absolute inset-0 opacity-[0.08]">
           <img
-            src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1800&q=70"
+            src="https://images.pexels.com/photos/28942196/pexels-photo-28942196.jpeg?auto=compress&cs=tinysrgb&w=1800"
             alt=""
             aria-hidden="true"
             loading="lazy"
@@ -206,7 +206,7 @@ export default function Home() {
       <section className="relative overflow-hidden py-20">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&w=1800&q=70"
+            src="https://images.pexels.com/photos/7739856/pexels-photo-7739856.jpeg?auto=compress&cs=tinysrgb&w=1800"
             alt=""
             aria-hidden="true"
             loading="lazy"

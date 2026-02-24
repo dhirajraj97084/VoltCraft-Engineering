@@ -25,7 +25,7 @@ export default function About() {
       <section className="relative overflow-hidden py-16">
         <div className="pointer-events-none absolute inset-0 opacity-[0.06]">
           <img
-            src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1800&q=70"
+            src="https://images.pexels.com/photos/11125742/pexels-photo-11125742.jpeg?auto=compress&cs=tinysrgb&w=1800"
             alt=""
             aria-hidden="true"
             loading="lazy"
@@ -47,7 +47,7 @@ export default function About() {
             </p>
             <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200 shadow-soft">
               <img
-                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1400&q=80"
+                src="https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&w=1400"
                 alt="Electrical engineers at work in industrial facility"
                 loading="lazy"
                 decoding="async"
@@ -55,7 +55,7 @@ export default function About() {
                 className="aspect-[16/10] w-full object-cover"
                 onError={(event) => {
                   event.currentTarget.src =
-                    "https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&w=1200&q=80";
+                    "https://images.pexels.com/photos/27102114/pexels-photo-27102114.jpeg?auto=compress&cs=tinysrgb&w=1200";
                 }}
               />
             </div>

@@ -18,7 +18,7 @@ export default function Services() {
       <section className="relative overflow-hidden py-16">
         <div className="pointer-events-none absolute inset-0 opacity-[0.07]">
           <img
-            src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1800&q=70"
+            src="https://images.pexels.com/photos/34194580/pexels-photo-34194580.jpeg?auto=compress&cs=tinysrgb&w=1800"
             alt=""
             aria-hidden="true"
             loading="lazy"
@@ -49,7 +49,7 @@ export default function Services() {
                   className="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"
                   onError={(event) => {
                     event.currentTarget.src =
-                      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80";
+                      "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&w=1200";
                   }}
                 />
                 <div className="p-6 sm:p-7">

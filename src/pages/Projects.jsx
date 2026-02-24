@@ -4,7 +4,7 @@ import SectionTitle from "../components/SectionTitle";
 import { projects } from "../data/projects";
 
 const fallbackImage =
-  "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80";
+  "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&w=1200";
 
 export default function Projects() {
   useEffect(() => {
@@ -21,7 +21,7 @@ export default function Projects() {
       <section className="relative overflow-hidden py-16">
         <div className="pointer-events-none absolute inset-0 opacity-[0.07]">
           <img
-            src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1800&q=70"
+            src="https://images.pexels.com/photos/33694032/pexels-photo-33694032.jpeg?auto=compress&cs=tinysrgb&w=1800"
             alt=""
             aria-hidden="true"
             loading="lazy"

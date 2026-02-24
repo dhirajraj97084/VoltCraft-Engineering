@@ -5,7 +5,7 @@ export const projects = [
     summary:
       "Executed structured installation scope for industrial power circuits, panel terminations, and plant utility connections.",
     image:
-      "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1400&q=80",
+      "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&w=1400",
   },
   {
     name: "Control Panel Wiring & PLC Integration",
@@ -13,7 +13,7 @@ export const projects = [
     summary:
       "Delivered HT/LT panel wiring and PLC connectivity upgrades to improve process stability and operator visibility.",
     image:
-      "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.pexels.com/photos/34194580/pexels-photo-34194580.jpeg?auto=compress&cs=tinysrgb&w=1400",
   },
   {
     name: "Lighting & Power Distribution Upgrade",
@@ -21,7 +21,7 @@ export const projects = [
     summary:
       "Modernized distribution lines and industrial lighting circuits for safe and reliable day-to-day plant operation.",
     image:
-      "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1400&q=80",
+      "https://images.pexels.com/photos/11125742/pexels-photo-11125742.jpeg?auto=compress&cs=tinysrgb&w=1400",
   },
   {
     name: "Factory Maintenance Reliability Cycle",
@@ -29,7 +29,7 @@ export const projects = [
     summary:
       "Implemented periodic maintenance programs to reduce unplanned stoppages and improve equipment readiness.",
     image:
-      "https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&w=1400&q=80",
+      "https://images.pexels.com/photos/27102114/pexels-photo-27102114.jpeg?auto=compress&cs=tinysrgb&w=1400",
   },
   {
     name: "Motor, Transformer & DG Service Works",
@@ -37,7 +37,7 @@ export const projects = [
     summary:
       "Completed maintenance and troubleshooting for motors, transformers, and DG units in industrial environments.",
     image:
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1400&q=80",
+      "https://images.pexels.com/photos/7739856/pexels-photo-7739856.jpeg?auto=compress&cs=tinysrgb&w=1400",
   },
   {
     name: "Machine Electrical Service Support",
@@ -45,6 +45,6 @@ export const projects = [
     summary:
       "Provided machine-side electrical servicing and corrective support for production continuity.",
     image:
-      "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1400&q=80",
+      "https://images.pexels.com/photos/33694031/pexels-photo-33694031.jpeg?auto=compress&cs=tinysrgb&w=1400",
   },
 ];

@@ -1,7 +1,9 @@
-export default function Logo({ small = false }) {
+export default function Logo({ small = false, light = false }) {
   const size = small ? "h-8 w-8" : "h-10 w-10";
   const textSize = small ? "text-base" : "text-lg";
   const subTextSize = small ? "text-[11px]" : "text-xs";
+  const titleColor = light ? "text-white" : "text-brand-navy";
+  const subtitleColor = light ? "text-brand-yellow" : "text-brand-blue";
 
   return (
     <div className="flex items-center gap-2">
@@ -25,10 +27,10 @@ export default function Logo({ small = false }) {
         <circle cx="60" cy="60" r="56" fill="none" stroke="#ffd22e" strokeWidth="4" />
       </svg>
       <div className="leading-tight">
-        <p className={`font-display font-semibold tracking-wide text-brand-navy ${textSize}`}>
+        <p className={`font-display font-semibold tracking-wide ${titleColor} ${textSize}`}>
           VoltCraft
         </p>
-        <p className={`${subTextSize} font-semibold uppercase tracking-[0.18em] text-brand-blue`}>
+        <p className={`${subTextSize} font-semibold uppercase tracking-[0.18em] ${subtitleColor}`}>
           Engineering
         </p>
       </div>

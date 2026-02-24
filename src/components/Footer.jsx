@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="bg-brand-navy text-slate-100">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-3 lg:px-8">
         <div>
-          <Logo small />
+          <Logo small light />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-200">
             VoltCraft Engineering delivers high-performance electrical systems with precision,
             safety, and long-term reliability.
@@ -48,16 +48,16 @@ export default function Footer() {
             <li>Contact: Dipendra Kumar Mishra</li>
             <li>
               <a href="tel:+919876543210" className="transition hover:text-brand-yellow" aria-label="Call VoltCraft Engineering">
-                +91 98765 43210
+                +91 89698 53434
               </a>
             </li>
             <li>
               <a
-                href="mailto:dsengg@gmail.com"
+                href="mailto:voltcraftengineering@gmail.com"
                 className="transition hover:text-brand-yellow"
                 aria-label="Email VoltCraft Engineering"
               >
-                dsengg@gmail.com
+                voltcraftengineering@gmail.com
               </a>
             </li>
           </ul>
