@@ -3,7 +3,7 @@ import { Facebook, Instagram, Linkedin, MessageCircle } from "lucide-react";
 import Logo from "./Logo";
 
 const whatsappUrl =
-  "https://wa.me/919876543210?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
+  "https://wa.me/918969853434?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
 const socialLinks = [
   { href: whatsappUrl, label: "Chat with VoltCraft on WhatsApp", Icon: MessageCircle },
   { href: "https://www.instagram.com/voltcraftengineering", label: "Visit VoltCraft on Instagram", Icon: Instagram },
@@ -71,7 +71,7 @@ export default function Footer() {
             <li>Service Areas: Anand, Vadodara, Ahmedabad, Nadiad</li>
             <li>Contact: Dipendra Kumar Mishra</li>
             <li>
-              <a href="tel:+919876543210" className="transition hover:text-brand-yellow" aria-label="Call VoltCraft Engineering">
+              <a href="tel:+918969853434" className="transition hover:text-brand-yellow" aria-label="Call VoltCraft Engineering">
                 +91 89698 53434
               </a>
             </li>

@@ -14,7 +14,7 @@ const navLinks = [
 const activeClass = "text-brand-navy";
 const idleClass = "text-slate-700 hover:text-brand-navy";
 const whatsappUrl =
-  "https://wa.me/919876543210?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
+  "https://wa.me/918969853434?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
 const socialLinks = [
   { href: whatsappUrl, label: "Chat with VoltCraft on WhatsApp", Icon: MessageCircle },
   { href: "https://www.instagram.com/voltcraftengineering", label: "Visit VoltCraft on Instagram", Icon: Instagram },

@@ -11,7 +11,7 @@ import Projects from "./pages/Projects";
 import Contact from "./pages/Contact";
 
 const whatsappUrl =
-  "https://wa.me/919876543210?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
+  "https://wa.me/918969853434?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
 
 function ScrollToTopOnRouteChange() {
   const { pathname } = useLocation();

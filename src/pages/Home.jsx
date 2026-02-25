@@ -7,7 +7,7 @@ import { projects } from "../data/projects";
 const fallbackImage =
   "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=900&dpr=1&fm=webp&q=80";
 const whatsappUrl =
-  "https://wa.me/919876543210?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
+  "https://wa.me/918969853434?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
 
 function ServiceCard({ item, idx }) {
   return (
