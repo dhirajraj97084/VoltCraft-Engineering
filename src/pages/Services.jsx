@@ -3,6 +3,9 @@ import PageHero from "../components/PageHero";
 import SectionTitle from "../components/SectionTitle";
 import { services } from "../data/services";
 
+const fallbackImage =
+  "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=750&dpr=1&fm=webp&q=80";
+
 export default function Services() {
   useEffect(() => {
     document.title = "Services | VoltCraft Engineering";
@@ -38,20 +41,24 @@ export default function Services() {
             {services.map((service) => (
               <article
                 key={service.title}
-                className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:border-brand-yellow hover:shadow-lift"
+                className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft transition duration-300 hover:-translate-y-1 hover:border-brand-yellow hover:shadow-lift"
               >
-                <img
-                  src={service.image}
-                  alt={service.title}
-                  loading="lazy"
-                  decoding="async"
-                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                  className="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"
-                  onError={(event) => {
-                    event.currentTarget.src =
-                      "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&w=1200";
-                  }}
-                />
+                <div className="relative aspect-[16/10] overflow-hidden">
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    loading="lazy"
+                    decoding="async"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                    className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-[1.06]"
+                    onError={(event) => {
+                      if (event.currentTarget.src !== fallbackImage) {
+                        event.currentTarget.src = fallbackImage;
+                      }
+                    }}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/20 via-transparent to-transparent" />
+                </div>
                 <div className="p-6 sm:p-7">
                   <h3 className="font-display text-xl font-semibold text-brand-navy">{service.title}</h3>
                   <p className="mt-3 text-base leading-relaxed text-slate-700">{service.description}</p>

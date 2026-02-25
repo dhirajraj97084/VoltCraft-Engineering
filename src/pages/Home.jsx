@@ -5,7 +5,9 @@ import { services } from "../data/services";
 import { projects } from "../data/projects";
 
 const fallbackImage =
-  "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&w=1400";
+  "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1400&h=900&dpr=1&fm=webp&q=80";
+const whatsappUrl =
+  "https://wa.me/919876543210?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
 
 function ServiceCard({ item, idx }) {
   return (
@@ -20,9 +22,11 @@ function ServiceCard({ item, idx }) {
           loading="lazy"
           decoding="async"
           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
-          className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+          className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-[1.06]"
           onError={(event) => {
-            event.currentTarget.src = fallbackImage;
+            if (event.currentTarget.src !== fallbackImage) {
+              event.currentTarget.src = fallbackImage;
+            }
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/55 via-brand-navy/20 to-transparent" />
@@ -71,7 +75,9 @@ export default function Home() {
             sizes="100vw"
             className="h-full w-full object-cover"
             onError={(event) => {
-              event.currentTarget.src = fallbackImage;
+              if (event.currentTarget.src !== fallbackImage) {
+                event.currentTarget.src = fallbackImage;
+              }
             }}
           />
         </div>
@@ -97,12 +103,15 @@ export default function Home() {
               >
                 Request Consultation
               </Link>
-              <Link
-                to="/projects"
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat with VoltCraft Engineering on WhatsApp"
                 className="rounded-full border border-white/40 px-6 py-3 font-semibold transition hover:border-brand-yellow hover:text-brand-yellow"
               >
-                View Projects
-              </Link>
+                Chat on WhatsApp
+              </a>
             </div>
           </div>
 
@@ -175,9 +184,11 @@ export default function Home() {
                   loading="lazy"
                   decoding="async"
                   sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                  className="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"
+                  className="aspect-[16/10] w-full object-cover transition duration-700 ease-out group-hover:scale-[1.06]"
                   onError={(event) => {
-                    event.currentTarget.src = fallbackImage;
+                    if (event.currentTarget.src !== fallbackImage) {
+                      event.currentTarget.src = fallbackImage;
+                    }
                   }}
                 />
                 <div className="p-6">

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
+import { Facebook, Instagram, Linkedin, MessageCircle } from "lucide-react";
 import Logo from "./Logo";
 
 const navLinks = [
@@ -12,6 +13,14 @@ const navLinks = [
 
 const activeClass = "text-brand-navy";
 const idleClass = "text-slate-700 hover:text-brand-navy";
+const whatsappUrl =
+  "https://wa.me/919876543210?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
+const socialLinks = [
+  { href: whatsappUrl, label: "Chat with VoltCraft on WhatsApp", Icon: MessageCircle },
+  { href: "https://www.instagram.com/voltcraftengineering", label: "Visit VoltCraft on Instagram", Icon: Instagram },
+  { href: "https://www.facebook.com/voltcraftengineering", label: "Visit VoltCraft on Facebook", Icon: Facebook },
+  { href: "https://www.linkedin.com/company/voltcraft-engineering", label: "Visit VoltCraft on LinkedIn", Icon: Linkedin },
+];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -63,6 +72,20 @@ export default function Navbar() {
           >
             Get Quote
           </NavLink>
+          <div className="flex items-center gap-2 border-l border-slate-200 pl-4" aria-label="Social media">
+            {socialLinks.map(({ href, label, Icon }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={label}
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition hover:border-brand-yellow hover:bg-brand-sky hover:text-brand-navy"
+              >
+                <Icon className="h-4 w-4" />
+              </a>
+            ))}
+          </div>
         </nav>
       </div>
 
@@ -86,6 +109,20 @@ export default function Navbar() {
               >
                 {link.label}
               </NavLink>
+            ))}
+          </div>
+          <div className="mt-4 flex items-center gap-2 border-t border-slate-200 pt-4" aria-label="Social media">
+            {socialLinks.map(({ href, label, Icon }) => (
+              <a
+                key={`mobile-${label}`}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={label}
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition hover:border-brand-yellow hover:bg-brand-sky hover:text-brand-navy"
+              >
+                <Icon className="h-4 w-4" />
+              </a>
             ))}
           </div>
         </nav>

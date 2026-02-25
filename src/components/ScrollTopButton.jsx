@@ -15,7 +15,7 @@ export default function ScrollTopButton() {
     <button
       type="button"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-      className="fixed bottom-6 right-6 z-40 rounded-full bg-brand-yellow px-4 py-2 text-sm font-semibold text-brand-navy shadow-lift transition hover:-translate-y-0.5"
+      className="fixed bottom-24 right-6 z-40 rounded-full bg-brand-yellow px-4 py-2 text-sm font-semibold text-brand-navy shadow-lift transition hover:-translate-y-0.5"
       aria-label="Scroll to top"
     >
       Top

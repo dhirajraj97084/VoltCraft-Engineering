@@ -4,7 +4,7 @@ import SectionTitle from "../components/SectionTitle";
 import { projects } from "../data/projects";
 
 const fallbackImage =
-  "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&w=1200";
+  "https://images.pexels.com/photos/10871585/pexels-photo-10871585.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=750&dpr=1&fm=webp&q=80";
 
 export default function Projects() {
   useEffect(() => {
@@ -48,12 +48,14 @@ export default function Projects() {
                     loading="lazy"
                     decoding="async"
                     sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                    className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                    className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-[1.06]"
                     onError={(event) => {
-                      event.currentTarget.src = fallbackImage;
+                      if (event.currentTarget.src !== fallbackImage) {
+                        event.currentTarget.src = fallbackImage;
+                      }
                     }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/70 via-brand-navy/20 to-transparent p-5 transition group-hover:from-brand-navy/80" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/75 via-brand-navy/25 to-transparent p-5 transition group-hover:from-brand-navy/85" />
                   <p className="absolute bottom-4 left-5 text-xs font-semibold uppercase tracking-[0.14em] text-brand-yellow sm:tracking-[0.2em]">
                     {project.category}
                   </p>

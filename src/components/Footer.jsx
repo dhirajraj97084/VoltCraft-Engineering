@@ -1,5 +1,15 @@
 import { Link } from "react-router-dom";
+import { Facebook, Instagram, Linkedin, MessageCircle } from "lucide-react";
 import Logo from "./Logo";
+
+const whatsappUrl =
+  "https://wa.me/919876543210?text=Hello%20VoltCraft%20Engineering%2C%20I%20need%20a%20quotation.";
+const socialLinks = [
+  { href: whatsappUrl, label: "Chat with VoltCraft on WhatsApp", Icon: MessageCircle },
+  { href: "https://www.instagram.com/voltcraftengineering", label: "Visit VoltCraft on Instagram", Icon: Instagram },
+  { href: "https://www.facebook.com/voltcraftengineering", label: "Visit VoltCraft on Facebook", Icon: Facebook },
+  { href: "https://www.linkedin.com/company/voltcraft-engineering", label: "Visit VoltCraft on LinkedIn", Icon: Linkedin },
+];
 
 export default function Footer() {
   return (
@@ -11,6 +21,20 @@ export default function Footer() {
             VoltCraft Engineering delivers high-performance electrical systems with precision,
             safety, and long-term reliability.
           </p>
+          <div className="mt-5 flex items-center gap-2" aria-label="Social media">
+            {socialLinks.map(({ href, label, Icon }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={label}
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/25 text-slate-100 transition hover:border-brand-yellow hover:bg-brand-yellow hover:text-brand-navy"
+              >
+                <Icon className="h-4 w-4" />
+              </a>
+            ))}
+          </div>
         </div>
 
         <div>
